@@ -4,7 +4,7 @@ go 1.26.6
 
 require (
 	github.com/coreos/go-systemd/v22 v22.7.0
-	github.com/modelcontextprotocol/go-sdk v1.8.1-0.20260914075210-e40f35d137b7
+	github.com/modelcontextprotocol/go-sdk v1.9.1-0.20261127161310-13d3c71f7f58
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/oauth2 v0.37.0
 	gopkg.in/yaml.v3 v3.0.1
