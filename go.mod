@@ -4,7 +4,7 @@ go 1.26.6
 
 require (
 	github.com/coreos/go-systemd/v22 v22.7.0
-	github.com/modelcontextprotocol/go-sdk v1.8.1-0.20260914075210-e40f35d137b7
+	github.com/modelcontextprotocol/go-sdk v1.9.1-0.20261218133218-508fb6849e4c
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/oauth2 v0.37.0
 	gopkg.in/yaml.v3 v3.0.1
@@ -14,7 +14,7 @@ require (
 // background context) until upstream cuts a release that includes it.
 
 require (
-	github.com/google/jsonschema-go v0.4.3 // indirect
+	github.com/google/jsonschema-go v0.4.4 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/segmentio/asm v1.1.3 // indirect
 	github.com/segmentio/encoding v0.5.4 // indirect
